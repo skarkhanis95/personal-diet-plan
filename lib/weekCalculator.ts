@@ -32,6 +32,15 @@ export function getTodayDayName(): string {
   return DAY_NAMES[new Date().getDay()];
 }
 
+/**
+ * Next day name; Sunday → Monday.
+ */
+export function getNextDayName(dayName: string): string {
+  const i = DAY_NAMES.indexOf(dayName as (typeof DAY_NAMES)[number]);
+  const next = i < 0 ? 0 : (i + 1) % DAY_NAMES.length;
+  return DAY_NAMES[next];
+}
+
 export function getPlanForWeek(
   plans: FamilyPlan[],
   week: number
