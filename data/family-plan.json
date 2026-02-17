@@ -1,0 +1,237 @@
+{
+    "profiles": {
+      "husband": {
+        "startWeight": 90,
+        "targetWeight": 83
+      },
+      "wife": {
+        "startWeight": 56,
+        "targetWeight": 50,
+        "allergies": ["eggs", "pineapple"],
+        "notes": "Breastfeeding twice daily"
+      }
+    },
+    "meta": {
+      "startDate": "2026-02-17",
+      "totalWeeks": 8
+    },
+    "plans": [
+      {
+        "plan_id": "A",
+        "weeks": [1,2],
+        "focus": "Balanced deficit",
+        "days": {
+          "Monday": {
+            "breakfast": {
+              "base": { "title": "Vegetable Oats Bowl with Chia" },
+              "overrides": {
+                "husband": { "add": "2 boiled eggs" },
+                "wife": { "add": "1 glass milk" }
+              }
+            },
+            "lunch": {
+              "base": { "title": "Grilled Chicken + 1 Roti + Salad + Buttermilk" },
+              "overrides": {
+                "husband": { "portion": "150g chicken" },
+                "wife": { "portion": "110g chicken" }
+              }
+            },
+            "dinner": {
+              "base": { "title": "Paneer + Stir Fry Vegetables" },
+              "overrides": {
+                "husband": { "swap": "Paneer or Chicken (150g)" }
+              }
+            }
+          },
+          "Tuesday": {
+            "breakfast": {
+              "base": { "title": "Besan Chilla (2) + Mint Chutney" }
+            },
+            "lunch": {
+              "base": { "title": "Chicken Curry + Small Brown Rice + Bhindi" },
+              "overrides": {
+                "husband": { "reduce": "Half portion rice" }
+              }
+            },
+            "dinner": {
+              "base": { "title": "Vegetable Soup + Paneer Cubes" }
+            }
+          },
+          "Wednesday": {
+            "breakfast": {
+              "base": { "title": "Poha (Small) + Sprouts Salad" },
+              "overrides": {
+                "husband": { "add": "2 egg whites" }
+              }
+            },
+            "lunch": {
+              "base": { "title": "Grilled Chicken + Quinoa + Salad" },
+              "overrides": {
+                "husband": { "portion": "150g chicken" },
+                "wife": { "portion": "100g chicken" }
+              }
+            },
+            "dinner": {
+              "base": { "title": "Spinach Paneer + Beans" }
+            }
+          },
+          "Thursday": {
+            "breakfast": {
+              "base": { "title": "Upma (Small Portion)" },
+              "overrides": {
+                "husband": { "add": "2 boiled eggs" }
+              }
+            },
+            "lunch": {
+              "base": { "title": "Chicken Tikka + 1 Roti + Lauki Sabzi" }
+            },
+            "dinner": {
+              "base": { "title": "Clear Veg Soup + Paneer" }
+            }
+          },
+          "Friday": {
+            "breakfast": {
+              "base": { "title": "Sprouts Chaat + Curd" }
+            },
+            "lunch": {
+              "base": { "title": "Chicken Curry + 1 Roti + Salad" }
+            },
+            "dinner": {
+              "base": { "title": "Paneer Bhurji + Cabbage Stir Fry" }
+            }
+          },
+          "Saturday": {
+            "breakfast": {
+              "base": { "title": "2 Idli + Sambar" },
+              "overrides": {
+                "husband": { "add": "2 boiled eggs" }
+              }
+            },
+            "lunch": {
+              "base": { "title": "Controlled Chicken Biryani + Raita" }
+            },
+            "dinner": {
+              "base": { "title": "Vegetable Soup + Paneer" }
+            }
+          },
+          "Sunday": {
+            "breakfast": {
+              "base": { "title": "1 Paratha + Curd" }
+            },
+            "lunch": {
+              "base": { "title": "Grilled Chicken + Small Brown Rice" }
+            },
+            "dinner": {
+              "base": { "title": "Light Vegetable Stir Fry" },
+              "overrides": {
+                "husband": { "add": "100g Chicken" }
+              }
+            }
+          }
+        }
+      },
+  
+      {
+        "plan_id": "B",
+        "weeks": [3,4],
+        "focus": "Lower carb",
+        "days": {
+          "Monday": {
+            "breakfast": {
+              "base": { "title": "Oats + Chia + Milk" },
+              "overrides": {
+                "husband": { "add": "2 egg whites" }
+              }
+            },
+            "lunch": {
+              "base": { "title": "Chicken Tikka + Stir Fry Vegetables" }
+            },
+            "dinner": {
+              "base": { "title": "Paneer Bhurji" }
+            }
+          },
+          "Tuesday": {
+            "breakfast": {
+              "base": { "title": "Besan Chilla" }
+            },
+            "lunch": {
+              "base": { "title": "Chicken Curry + 1 Roti" }
+            },
+            "dinner": {
+              "base": { "title": "Vegetable Soup + Paneer" }
+            }
+          }
+        }
+      },
+  
+      {
+        "plan_id": "C",
+        "weeks": [5,6],
+        "focus": "Carb cycling",
+        "days": {
+          "Monday": {
+            "breakfast": {
+              "base": { "title": "Oats Bowl" },
+              "overrides": {
+                "husband": { "add": "2 boiled eggs" }
+              }
+            },
+            "lunch": {
+              "base": { "title": "Chicken + Vegetables" }
+            },
+            "dinner": {
+              "base": { "title": "Paneer + Spinach" }
+            }
+          },
+          "Saturday": {
+            "breakfast": {
+              "base": { "title": "Idli (2)" }
+            },
+            "lunch": {
+              "base": { "title": "Controlled Chicken Biryani" }
+            },
+            "dinner": {
+              "base": { "title": "Soup + Paneer" }
+            }
+          }
+        }
+      },
+  
+      {
+        "plan_id": "D",
+        "weeks": [7,8],
+        "focus": "Final tightening",
+        "days": {
+          "Monday": {
+            "breakfast": {
+              "base": { "title": "Oats + Milk" },
+              "overrides": {
+                "husband": { "add": "2 egg whites" }
+              }
+            },
+            "lunch": {
+              "base": { "title": "Grilled Chicken + Vegetables" }
+            },
+            "dinner": {
+              "base": { "title": "Paneer + Stir Fry Veg" }
+            }
+          },
+          "Sunday": {
+            "breakfast": {
+              "base": { "title": "Upma (Small)" }
+            },
+            "lunch": {
+              "base": { "title": "Chicken + 1 Roti" }
+            },
+            "dinner": {
+              "base": { "title": "Light Veg Soup" },
+              "overrides": {
+                "husband": { "add": "100g Chicken" }
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+  

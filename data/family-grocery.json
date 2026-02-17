@@ -1,0 +1,166 @@
+{
+    "meta": {
+      "servingSize": "2 adults",
+      "unitNote": "Quantities approximate for 7 days"
+    },
+    "weeks": [
+      {
+        "plan_id": "A",
+        "weeks": [1,2],
+        "grocery": {
+          "proteins": [
+            { "item": "Chicken breast", "quantity": "2.5 kg" },
+            { "item": "Paneer", "quantity": "1.5 kg" },
+            { "item": "Greek yogurt / Curd", "quantity": "2 kg" },
+            { "item": "Milk", "quantity": "7 liters" }
+          ],
+          "grains": [
+            { "item": "Whole wheat flour", "quantity": "1.5 kg" },
+            { "item": "Brown rice", "quantity": "1 kg" },
+            { "item": "Quinoa", "quantity": "500 g" },
+            { "item": "Oats", "quantity": "1 kg" },
+            { "item": "Rava (for upma)", "quantity": "500 g" }
+          ],
+          "vegetables": [
+            { "item": "Spinach", "quantity": "500 g" },
+            { "item": "Lauki", "quantity": "2 medium" },
+            { "item": "Bhindi", "quantity": "500 g" },
+            { "item": "Cabbage", "quantity": "1 medium" },
+            { "item": "Beans", "quantity": "500 g" },
+            { "item": "Carrot", "quantity": "500 g" },
+            { "item": "Tomato", "quantity": "1 kg" },
+            { "item": "Onion", "quantity": "1 kg" }
+          ],
+          "fruits": [
+            { "item": "Apple", "quantity": "6" },
+            { "item": "Guava", "quantity": "4" },
+            { "item": "Banana", "quantity": "6" }
+          ],
+          "nuts_seeds": [
+            { "item": "Almonds", "quantity": "500 g" },
+            { "item": "Walnuts", "quantity": "250 g" },
+            { "item": "Chia seeds", "quantity": "200 g" },
+            { "item": "Roasted makhana", "quantity": "500 g" }
+          ],
+          "others": [
+            { "item": "Buttermilk", "quantity": "3 liters" },
+            { "item": "Olive oil / Mustard oil", "quantity": "500 ml" },
+            { "item": "Mint chutney ingredients", "quantity": "1 bunch mint" }
+          ]
+        }
+      },
+  
+      {
+        "plan_id": "B",
+        "weeks": [3,4],
+        "grocery": {
+          "proteins": [
+            { "item": "Chicken breast", "quantity": "2.3 kg" },
+            { "item": "Paneer", "quantity": "1.3 kg" },
+            { "item": "Greek yogurt", "quantity": "2 kg" },
+            { "item": "Milk", "quantity": "6 liters" }
+          ],
+          "grains": [
+            { "item": "Whole wheat flour", "quantity": "1 kg" },
+            { "item": "Oats", "quantity": "800 g" },
+            { "item": "Brown rice", "quantity": "800 g" }
+          ],
+          "vegetables": [
+            { "item": "Spinach", "quantity": "500 g" },
+            { "item": "Zucchini / Tinda", "quantity": "500 g" },
+            { "item": "Bhindi", "quantity": "500 g" },
+            { "item": "Cucumber", "quantity": "5" },
+            { "item": "Tomato", "quantity": "1 kg" },
+            { "item": "Onion", "quantity": "1 kg" }
+          ],
+          "fruits": [
+            { "item": "Apple", "quantity": "6" },
+            { "item": "Papaya", "quantity": "1 medium" }
+          ],
+          "nuts_seeds": [
+            { "item": "Almonds", "quantity": "400 g" },
+            { "item": "Chia seeds", "quantity": "200 g" },
+            { "item": "Roasted chana", "quantity": "500 g" }
+          ],
+          "others": [
+            { "item": "Coconut water", "quantity": "4 bottles" },
+            { "item": "Cooking oil", "quantity": "500 ml" }
+          ]
+        }
+      },
+  
+      {
+        "plan_id": "C",
+        "weeks": [5,6],
+        "grocery": {
+          "proteins": [
+            { "item": "Chicken breast", "quantity": "2.5 kg" },
+            { "item": "Paneer", "quantity": "1.2 kg" },
+            { "item": "Greek yogurt", "quantity": "1.5 kg" },
+            { "item": "Milk", "quantity": "6 liters" }
+          ],
+          "grains": [
+            { "item": "Whole wheat flour", "quantity": "1 kg" },
+            { "item": "Brown rice", "quantity": "1 kg" },
+            { "item": "Oats", "quantity": "800 g" }
+          ],
+          "vegetables": [
+            { "item": "Spinach", "quantity": "500 g" },
+            { "item": "Beans", "quantity": "500 g" },
+            { "item": "Cabbage", "quantity": "1 medium" },
+            { "item": "Carrot", "quantity": "500 g" },
+            { "item": "Tomato", "quantity": "1 kg" },
+            { "item": "Onion", "quantity": "1 kg" }
+          ],
+          "fruits": [
+            { "item": "Apple", "quantity": "6" },
+            { "item": "Banana", "quantity": "6" }
+          ],
+          "nuts_seeds": [
+            { "item": "Almonds", "quantity": "400 g" },
+            { "item": "Makhana", "quantity": "400 g" }
+          ],
+          "others": [
+            { "item": "Buttermilk", "quantity": "3 liters" },
+            { "item": "Cooking oil", "quantity": "500 ml" }
+          ]
+        }
+      },
+  
+      {
+        "plan_id": "D",
+        "weeks": [7,8],
+        "grocery": {
+          "proteins": [
+            { "item": "Chicken breast", "quantity": "2.7 kg" },
+            { "item": "Paneer", "quantity": "1.5 kg" },
+            { "item": "Greek yogurt", "quantity": "1.5 kg" },
+            { "item": "Milk", "quantity": "6 liters" }
+          ],
+          "grains": [
+            { "item": "Whole wheat flour", "quantity": "800 g" },
+            { "item": "Oats", "quantity": "600 g" }
+          ],
+          "vegetables": [
+            { "item": "Spinach", "quantity": "600 g" },
+            { "item": "Beans", "quantity": "600 g" },
+            { "item": "Cabbage", "quantity": "1 medium" },
+            { "item": "Tomato", "quantity": "1 kg" },
+            { "item": "Onion", "quantity": "1 kg" }
+          ],
+          "fruits": [
+            { "item": "Apple", "quantity": "6" }
+          ],
+          "nuts_seeds": [
+            { "item": "Almonds", "quantity": "400 g" },
+            { "item": "Chia seeds", "quantity": "200 g" }
+          ],
+          "others": [
+            { "item": "Cooking oil", "quantity": "500 ml" },
+            { "item": "Buttermilk", "quantity": "2 liters" }
+          ]
+        }
+      }
+    ]
+  }
+  

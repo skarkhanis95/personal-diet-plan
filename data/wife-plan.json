@@ -1,0 +1,272 @@
+{
+  "profile": {
+    "name": "Wife",
+    "startWeight": 56,
+    "targetWeight": 50,
+    "startDate": "2026-02-17",
+    "allergies": ["eggs", "pineapple"],
+    "notes": "Breastfeeding twice daily. Moderate calorie deficit only."
+  },
+  "meta": {
+    "calorieTarget": "1900-2100",
+    "proteinTarget": "90-100g",
+    "mealsPerDay": 6
+  },
+  "plans": [
+    {
+      "plan_id": "A",
+      "weeks": [1,2],
+      "focus": "Balanced fat loss with stable energy",
+      "days": {
+        "Monday": {
+          "breakfast": { "title": "Vegetable oats cooked in milk" },
+          "midMorning": { "title": "Almonds + apple" },
+          "lunch": { "title": "Grilled chicken (120g) + 1 roti + lauki sabzi + salad" },
+          "eveningSnack": { "title": "Greek yogurt + chia seeds" },
+          "dinner": { "title": "Paneer bhurji + sauté beans" },
+          "lateSnack": { "title": "Warm turmeric milk" }
+        },
+        "Tuesday": {
+          "breakfast": { "title": "Besan chilla (2) + mint chutney" },
+          "midMorning": { "title": "Coconut water + peanuts" },
+          "lunch": { "title": "Chicken curry + small brown rice + bhindi" },
+          "eveningSnack": { "title": "Roasted makhana" },
+          "dinner": { "title": "Vegetable soup + paneer cubes" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Wednesday": {
+          "breakfast": { "title": "Poha (small) + sprouts salad" },
+          "midMorning": { "title": "Apple + peanut butter (1 tsp)" },
+          "lunch": { "title": "Grilled chicken + quinoa + cucumber salad" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Spinach paneer + cabbage stir fry" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Thursday": {
+          "breakfast": { "title": "Upma (small) + glass of milk" },
+          "midMorning": { "title": "Almonds + walnuts" },
+          "lunch": { "title": "Chicken tikka + 1 roti + tinda sabzi" },
+          "eveningSnack": { "title": "Protein smoothie (milk + peanut butter)" },
+          "dinner": { "title": "Clear veg soup + paneer tikka" },
+          "lateSnack": { "title": "Guava" }
+        },
+        "Friday": {
+          "breakfast": { "title": "Sprouts chaat + curd" },
+          "midMorning": { "title": "Coconut water" },
+          "lunch": { "title": "Chicken curry + 1 roti + bhindi" },
+          "eveningSnack": { "title": "Makhana" },
+          "dinner": { "title": "Paneer stir fry + beans" },
+          "lateSnack": { "title": "Warm milk" }
+        },
+        "Saturday": {
+          "breakfast": { "title": "2 idli + sambar" },
+          "midMorning": { "title": "Mixed nuts" },
+          "lunch": { "title": "Controlled chicken biryani + raita" },
+          "eveningSnack": { "title": "Fruit bowl (no pineapple)" },
+          "dinner": { "title": "Vegetable soup + paneer cubes" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Sunday": {
+          "breakfast": { "title": "1 paratha + curd" },
+          "midMorning": { "title": "Almonds" },
+          "lunch": { "title": "Grilled chicken + small brown rice" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Light vegetable stir fry + paneer" },
+          "lateSnack": { "title": "Milk" }
+        }
+      }
+    },
+
+    {
+      "plan_id": "B",
+      "weeks": [3,4],
+      "focus": "Lower carb but breastfeeding safe",
+      "days": {
+        "Monday": {
+          "breakfast": { "title": "Oats + chia + milk" },
+          "midMorning": { "title": "Apple + almonds" },
+          "lunch": { "title": "Chicken tikka + sauté vegetables" },
+          "eveningSnack": { "title": "Greek yogurt + seeds" },
+          "dinner": { "title": "Paneer bhurji" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Tuesday": {
+          "breakfast": { "title": "Besan chilla" },
+          "midMorning": { "title": "Coconut water" },
+          "lunch": { "title": "Chicken curry + 1 roti" },
+          "eveningSnack": { "title": "Roasted chana" },
+          "dinner": { "title": "Vegetable soup + paneer" },
+          "lateSnack": { "title": "Guava" }
+        },
+        "Wednesday": {
+          "breakfast": { "title": "Sprouts salad + milk" },
+          "midMorning": { "title": "Walnuts" },
+          "lunch": { "title": "Grilled chicken + vegetables" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Paneer tikka + spinach" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Thursday": {
+          "breakfast": { "title": "Upma (small)" },
+          "midMorning": { "title": "Apple" },
+          "lunch": { "title": "Chicken + 1 roti + lauki" },
+          "eveningSnack": { "title": "Makhana" },
+          "dinner": { "title": "Vegetable stir fry + paneer" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Friday": {
+          "breakfast": { "title": "Poha (small)" },
+          "midMorning": { "title": "Almonds" },
+          "lunch": { "title": "Chicken curry + bhindi" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Paneer + cabbage stir fry" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Saturday": {
+          "breakfast": { "title": "Idli (2)" },
+          "midMorning": { "title": "Fruit (no pineapple)" },
+          "lunch": { "title": "Chicken pulao (controlled)" },
+          "eveningSnack": { "title": "Makhana" },
+          "dinner": { "title": "Soup + paneer" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Sunday": {
+          "breakfast": { "title": "Paratha (1)" },
+          "midMorning": { "title": "Almonds" },
+          "lunch": { "title": "Grilled chicken + small rice" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Vegetable stir fry" },
+          "lateSnack": { "title": "Milk" }
+        }
+      }
+    },
+
+    {
+      "plan_id": "C",
+      "weeks": [5,6],
+      "focus": "Carb cycling (gentle)",
+      "days": {
+        "Monday": {
+          "breakfast": { "title": "Oats + milk" },
+          "midMorning": { "title": "Almonds" },
+          "lunch": { "title": "Chicken + vegetables" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Paneer + spinach" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Tuesday": {
+          "breakfast": { "title": "Besan chilla" },
+          "midMorning": { "title": "Apple" },
+          "lunch": { "title": "Chicken + 1 roti" },
+          "eveningSnack": { "title": "Makhana" },
+          "dinner": { "title": "Soup + paneer" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Wednesday": {
+          "breakfast": { "title": "Sprouts salad" },
+          "midMorning": { "title": "Walnuts" },
+          "lunch": { "title": "Chicken + brown rice" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Paneer stir fry" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Thursday": {
+          "breakfast": { "title": "Upma (small)" },
+          "midMorning": { "title": "Fruit" },
+          "lunch": { "title": "Chicken tikka + vegetables" },
+          "eveningSnack": { "title": "Roasted chana" },
+          "dinner": { "title": "Paneer + beans" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Friday": {
+          "breakfast": { "title": "Poha (small)" },
+          "midMorning": { "title": "Almonds" },
+          "lunch": { "title": "Chicken curry + 1 roti" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Vegetable stir fry" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Saturday": {
+          "breakfast": { "title": "Idli" },
+          "midMorning": { "title": "Fruit (no pineapple)" },
+          "lunch": { "title": "Controlled chicken biryani" },
+          "eveningSnack": { "title": "Makhana" },
+          "dinner": { "title": "Soup + paneer" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Sunday": {
+          "breakfast": { "title": "Paratha (1)" },
+          "midMorning": { "title": "Almonds" },
+          "lunch": { "title": "Grilled chicken + small rice" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Light veg stir fry" },
+          "lateSnack": { "title": "Milk" }
+        }
+      }
+    },
+
+    {
+      "plan_id": "D",
+      "weeks": [7,8],
+      "focus": "Final tightening (safe)",
+      "days": {
+        "Monday": {
+          "breakfast": { "title": "Oats + milk" },
+          "midMorning": { "title": "Almonds" },
+          "lunch": { "title": "Grilled chicken + vegetables" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Paneer + spinach" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Tuesday": {
+          "breakfast": { "title": "Besan chilla" },
+          "midMorning": { "title": "Apple" },
+          "lunch": { "title": "Chicken + 1 roti" },
+          "eveningSnack": { "title": "Makhana" },
+          "dinner": { "title": "Vegetable soup + paneer" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Wednesday": {
+          "breakfast": { "title": "Sprouts salad" },
+          "midMorning": { "title": "Walnuts" },
+          "lunch": { "title": "Chicken + vegetables" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Paneer bhurji" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Thursday": {
+          "breakfast": { "title": "Upma (small)" },
+          "midMorning": { "title": "Fruit" },
+          "lunch": { "title": "Chicken tikka + vegetables" },
+          "eveningSnack": { "title": "Roasted chana" },
+          "dinner": { "title": "Paneer stir fry" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Friday": {
+          "breakfast": { "title": "Poha (small)" },
+          "midMorning": { "title": "Almonds" },
+          "lunch": { "title": "Chicken + 1 roti" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Vegetable stir fry" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Saturday": {
+          "breakfast": { "title": "Idli" },
+          "midMorning": { "title": "Fruit" },
+          "lunch": { "title": "Chicken pulao (controlled)" },
+          "eveningSnack": { "title": "Makhana" },
+          "dinner": { "title": "Soup + paneer" },
+          "lateSnack": { "title": "Milk" }
+        },
+        "Sunday": {
+          "breakfast": { "title": "Paratha (1)" },
+          "midMorning": { "title": "Almonds" },
+          "lunch": { "title": "Grilled chicken + small rice" },
+          "eveningSnack": { "title": "Greek yogurt" },
+          "dinner": { "title": "Light veg soup" },
+          "lateSnack": { "title": "Milk" }
+        }
+      }
+    }
+  ]
+}

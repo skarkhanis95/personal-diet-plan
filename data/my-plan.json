@@ -1,0 +1,221 @@
+{
+  "profile": {
+    "name": "Husband",
+    "startWeight": 90,
+    "targetWeight": 83,
+    "startDate": "2026-02-17"
+  },
+  "meta": {
+    "goal": "Weight loss from 90kg to 83kg in 8 weeks",
+    "duration_weeks": 8,
+    "calorie_target_per_day": "1900-2100",
+    "protein_target_grams_per_day": "150-170",
+    "structure": {
+      "wake_time": "08:30",
+      "office_hours": "13:00-22:00",
+      "meals": ["breakfast", "lunch", "snack", "dinner"]
+    }
+  },
+
+  "plans": [
+    {
+      "plan_id": "A",
+      "weeks": [1, 2],
+      "focus": "Balanced deficit with moderate carbs",
+      "days": {
+        "Monday": {
+          "breakfast": "3 egg omelette (onion + spinach) + 1 multigrain roti",
+          "lunch": "150g grilled chicken + 1 cup brown rice + cucumber salad + buttermilk",
+          "snack": "Roasted chana + green tea",
+          "dinner": "Palak paneer (low oil) + stir fry beans"
+        },
+        "Tuesday": {
+          "breakfast": "Oats + whey protein + chia seeds + 5 almonds",
+          "lunch": "Fish curry (150g) + 1 roti + lauki sabzi",
+          "snack": "Apple + 1 tbsp peanut butter",
+          "dinner": "Chicken soup + sauté vegetables"
+        },
+        "Wednesday": {
+          "breakfast": "Vegetable poha (small portion) + 2 boiled eggs",
+          "lunch": "Rajma (1 cup) + 1 roti + salad",
+          "snack": "Greek yogurt",
+          "dinner": "Grilled fish + broccoli stir fry"
+        },
+        "Thursday": {
+          "breakfast": "Besan chilla (2) + mint chutney + 2 egg whites",
+          "lunch": "Chicken tikka + 1 cup quinoa + salad",
+          "snack": "Coconut water + handful peanuts",
+          "dinner": "Paneer bhurji + cabbage stir fry"
+        },
+        "Friday": {
+          "breakfast": "2 idli + sambar + 2 boiled eggs",
+          "lunch": "Fish curry + 1 roti + bhindi",
+          "snack": "Protein shake",
+          "dinner": "Clear veg soup + grilled chicken"
+        },
+        "Saturday": {
+          "breakfast": "Upma (small portion) + 3 egg omelette",
+          "lunch": "Controlled portion chicken biryani + raita + salad",
+          "snack": "Roasted makhana",
+          "dinner": "Paneer salad"
+        },
+        "Sunday": {
+          "breakfast": "1 paratha + curd + 3 egg whites",
+          "lunch": "Grilled fish + small brown rice + salad",
+          "snack": "Fruit bowl",
+          "dinner": "Veg soup"
+        }
+      }
+    },
+
+    {
+      "plan_id": "B",
+      "weeks": [3, 4],
+      "focus": "Lower carbs, higher protein",
+      "days": {
+        "Monday": {
+          "breakfast": "4 egg white omelette + 1 whole egg",
+          "lunch": "Grilled chicken + stir fry vegetables (no rice)",
+          "snack": "Greek yogurt + seeds",
+          "dinner": "Paneer tikka + sauté spinach"
+        },
+        "Tuesday": {
+          "breakfast": "Sprouts salad + 2 boiled eggs",
+          "lunch": "Fish curry + 1 roti + cabbage",
+          "snack": "Apple",
+          "dinner": "Chicken clear soup + broccoli"
+        },
+        "Wednesday": {
+          "breakfast": "Oats (small) + whey",
+          "lunch": "Chole (small portion) + salad",
+          "snack": "Roasted chana",
+          "dinner": "Grilled fish + zucchini"
+        },
+        "Thursday": {
+          "breakfast": "Besan chilla + 2 egg whites",
+          "lunch": "Chicken tikka + sauté vegetables",
+          "snack": "Protein shake",
+          "dinner": "Paneer bhurji"
+        },
+        "Friday": {
+          "breakfast": "Vegetable dosa (small) + 2 boiled eggs",
+          "lunch": "Fish curry + 1 roti",
+          "snack": "Coconut water",
+          "dinner": "Grilled chicken + beans"
+        },
+        "Saturday": {
+          "breakfast": "Omelette + multigrain toast (1)",
+          "lunch": "Chicken pulao (controlled)",
+          "snack": "Makhana",
+          "dinner": "Soup + paneer"
+        },
+        "Sunday": {
+          "breakfast": "Upma (small)",
+          "lunch": "Fish + brown rice (small)",
+          "snack": "Fruit",
+          "dinner": "Light veg stir fry"
+        }
+      }
+    },
+
+    {
+      "plan_id": "C",
+      "weeks": [5, 6],
+      "focus": "Carb cycling",
+      "days": {
+        "Monday": {
+          "breakfast": "Egg omelette",
+          "lunch": "Chicken + vegetables",
+          "snack": "Greek yogurt",
+          "dinner": "Paneer + spinach"
+        },
+        "Tuesday": {
+          "breakfast": "Oats + whey",
+          "lunch": "Fish + stir fry vegetables",
+          "snack": "Peanuts",
+          "dinner": "Chicken soup"
+        },
+        "Wednesday": {
+          "breakfast": "Sprouts salad + eggs",
+          "lunch": "Chicken + 1 roti",
+          "snack": "Protein shake",
+          "dinner": "Paneer + broccoli"
+        },
+        "Thursday": {
+          "breakfast": "Besan chilla",
+          "lunch": "Fish + vegetables",
+          "snack": "Apple",
+          "dinner": "Grilled chicken"
+        },
+        "Friday": {
+          "breakfast": "Oats",
+          "lunch": "Chicken + brown rice",
+          "snack": "Makhana",
+          "dinner": "Light soup"
+        },
+        "Saturday": {
+          "breakfast": "Idli + eggs",
+          "lunch": "Controlled biryani",
+          "snack": "Fruit",
+          "dinner": "Paneer salad"
+        },
+        "Sunday": {
+          "breakfast": "Paratha (1)",
+          "lunch": "Fish + rice",
+          "snack": "Greek yogurt",
+          "dinner": "Veg soup"
+        }
+      }
+    },
+
+    {
+      "plan_id": "D",
+      "weeks": [7, 8],
+      "focus": "Final tightening phase (low carb)",
+      "days": {
+        "Monday": {
+          "breakfast": "4 egg whites + 1 whole egg",
+          "lunch": "Grilled chicken + vegetables",
+          "snack": "Greek yogurt",
+          "dinner": "Paneer + spinach"
+        },
+        "Tuesday": {
+          "breakfast": "Sprouts + eggs",
+          "lunch": "Fish + sauté vegetables",
+          "snack": "Almonds",
+          "dinner": "Chicken soup"
+        },
+        "Wednesday": {
+          "breakfast": "Oats (small) + whey",
+          "lunch": "Chicken tikka + salad",
+          "snack": "Protein shake",
+          "dinner": "Paneer bhurji"
+        },
+        "Thursday": {
+          "breakfast": "Besan chilla + eggs",
+          "lunch": "Fish + vegetables",
+          "snack": "Roasted chana",
+          "dinner": "Grilled chicken"
+        },
+        "Friday": {
+          "breakfast": "Omelette",
+          "lunch": "Chicken + 1 roti",
+          "snack": "Apple",
+          "dinner": "Veg soup"
+        },
+        "Saturday": {
+          "breakfast": "Eggs + multigrain toast",
+          "lunch": "Chicken pulao (controlled)",
+          "snack": "Makhana",
+          "dinner": "Paneer salad"
+        },
+        "Sunday": {
+          "breakfast": "Upma (small)",
+          "lunch": "Fish + small rice",
+          "snack": "Fruit",
+          "dinner": "Light soup"
+        }
+      }
+    }
+  ]
+}

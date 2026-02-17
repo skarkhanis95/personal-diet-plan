@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #334155;
+  --background: #faf8fc;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --primary: #7c3aed;
+  --primary-foreground: #fff;
+  /* Flat pastel palette */
+  --pastel-mint: #ccfbf1;
+  --pastel-lavender: #e9d5ff;
+  --pastel-peach: #ffedd5;
+  --pastel-sky: #e0f2fe;
+  --pastel-rose: #ffe4e6;
+  --pastel-violet: #ede9fe;
+  --pastel-amber: #fef3c7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground: #e2e8f0;
+    --background: #1e1b24;
+    --muted: #94a3b8;
+    --border: #334155;
+    --primary: #a78bfa;
+    --primary-foreground: #1e1b24;
+    --pastel-mint: #134e4a;
+    --pastel-lavender: #4c1d95;
+    --pastel-peach: #9a3412;
+    --pastel-sky: #0c4a6e;
+    --pastel-rose: #881337;
+    --pastel-violet: #3730a3;
+    --pastel-amber: #78350f;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
